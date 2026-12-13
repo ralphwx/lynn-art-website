@@ -66,7 +66,7 @@ let galleryData = [
                 title: "Elemental",
             },
             {
-                src: "nebula.jpg",
+                src: "nebula.JPG",
                 title: "Nebula"
             }
         ],
